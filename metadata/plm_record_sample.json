@@ -1,0 +1,14 @@
+{
+  "doc_number": "DOC-002",
+  "description": "Pump Housing",
+  "revision_level": "B",
+  "sheet_size": "A1",
+  "template_used": "GE Standard",
+  "certificate_name": "ISO 9001",
+  "valid_until": "2027-12-31",
+  "renewal_due": "2027-12-01",
+  "region": "Europe",
+  "submitted_by": "vendor_user",
+  "submission_timestamp": "2026-01-01T10:00:00Z",
+  "file_url_example": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/engineering/DOC-002_PumpHousing_RevB_A1.pdf"
+}
